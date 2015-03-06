@@ -6,6 +6,8 @@ Embora o intuito seja dar experiências práticas para os alunos do curso, os pr
 ## starting01
 Sistema web para inscrições e emissões de certificados em eventos acadêmicos.
 
+
+## Agenda de encontros
 * Fevereiro
  25 - Abertura: conversa com todos os alunos. Lançamento do projeto, proposta do sistema e cronograma e metodologia de trabalho.
 * Março
@@ -24,4 +26,4 @@ Segunda 01: Terceiro encontro de realinhamento
 Sábado 13:
 Sábado 27: 
 * Julho
-Sexta 03: Avaliação do resultado e encerramento.
+Sexta 03: Avaliação do resultado e encerramento
