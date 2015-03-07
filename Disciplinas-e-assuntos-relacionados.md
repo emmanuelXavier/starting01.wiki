@@ -3,7 +3,7 @@
 * Engenharia de Software
     * Requisitos de software
 * Banco de Dados
-    Relacionamentos entre entidades
-    Cardinalidade
-    Normalização
+    * Relacionamentos entre entidades
+    * Cardinalidade
+    * Normalização
 
