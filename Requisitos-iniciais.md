@@ -146,9 +146,29 @@ DATA E HORA DA ATIVIDADE
 LOCAL DA ATIVIDADE
 QUANTIDADE DE INSCRITOS
 
-###[RF015] - Emissão de certificados para participantes: 
+###[RF016] - Emissão de certificados para participantes (PALESTRANTE): 
 Emite os certificados dos palestrantes através do CPF.
+NOME DA INSTITUIÇÃO
+NOME DO EVENTO
+NOME DA ATIVIDADE 
+CARGA HORARIA DA ATIVIDADE
+NOME DO PALESTRANTE
 
-[Emmanuel] - Emissão de certificados para ouvintes: Emite os certificados dos ouvintes através do CPF.
+###[RF017] - Emissão de certificados para ouvintes: 
+Emite os certificados dos ouvintes através do CPF.
+NOME DA INSTITUIÇÃO
+NOME DO EVENTO
+NOME DA ATIVIDADE 
+CARGA HORARIA DA ATIVIDADE
+NOME DO INSCRITO
 
-[Jorge] - Recepção de Trabalhos: Recebe os trabalhos e os classifica por curso/atividade de inscrição, emitindo comprovante de entrega com os dados do trabalho.
+###[RF018] - Recepção de Trabalhos: 
+Recebe os trabalhos e os classifica por curso/atividade de inscrição, emitindo comprovante de entrega com os dados do trabalho. (REQUISITOS FUTURO)
+
+###[RF018] - Emissão de certificados para organizadores: 
+Emite os certificados dos ouvintes através do CPF.
+NOME DA INSTITUIÇÃO
+NOME DO EVENTO
+NOME DA ATIVIDADE 
+CARGA HORARIA DA ATIVIDADE
+NOME DO ORGANIZADOR
