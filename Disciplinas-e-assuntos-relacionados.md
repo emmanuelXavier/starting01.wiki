@@ -1,4 +1,4 @@
-**Abaixo os assuntos e disciplinas relacionados ao projeto**
+#Abaixo os assuntos e disciplinas relacionados ao projeto
 
 ### Reunião de 07 de Março de 2015
 * Engenharia de Software
