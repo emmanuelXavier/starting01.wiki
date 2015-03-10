@@ -5,7 +5,7 @@
 ***
 
 * Março
-* * Sábado 07: Especificação dos requisitos do sistema
+* * Sábado 07: [Especificação dos requisitos do sistema](https://github.com/emmanuelXavier/starting01/wiki/Requisitos-iniciais)
 * * Sábado 21:
 * * Quinta 26: Primeiro encontro de realinhamento
 ***
