@@ -6,7 +6,7 @@
 
 * Março
 * * Sábado 07: [Especificação dos requisitos do sistema](https://github.com/emmanuelXavier/starting01/wiki/Requisitos-iniciais)
-* * Sábado 21:
+* * Sábado 21: Conhecimentos exigidos - Diagrama de Classe, Diagrama de Caso de Uso, Diagrama Entidade-Relacionamento, Semantic UI.
 * * Quinta 26: Primeiro encontro de realinhamento
 ***
 
