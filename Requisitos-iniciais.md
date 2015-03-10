@@ -165,7 +165,7 @@ NOME DO INSCRITO
 ###[RF018] - Recepção de Trabalhos: 
 Recebe os trabalhos e os classifica por curso/atividade de inscrição, emitindo comprovante de entrega com os dados do trabalho. (REQUISITOS FUTURO)
 
-###[RF018] - Emissão de certificados para organizadores: 
+###[RF019] - Emissão de certificados para organizadores: 
 Emite os certificados dos ouvintes através do CPF.
 NOME DA INSTITUIÇÃO
 NOME DO EVENTO
