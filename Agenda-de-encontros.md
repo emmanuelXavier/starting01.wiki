@@ -5,7 +5,7 @@
 ***
 
 * Março
-* * Sábado 07: 
+* * Sábado 07: Especificação dos requisitos do sistema
 * * Sábado 21:
 * * Quinta 26: Primeiro encontro de realinhamento
 ***
