@@ -16,8 +16,8 @@
 
 ### Reunião de 21 de Março de 2015
 
-**ATIVIDADE:** **Modelo entidade-relacionamento**
-
+**ATIVIDADE:** [**Modelo entidade-relacionamento**](https://github.com/emmanuelXavier/starting01/wiki/Modelo-entidade---relacionamento---21-de-Março-de-2015)
+ 
 **DISCIPLINAS/ASSUNTOS**
 * Banco de Dados
     * Modelo entidade - relacionamentos
