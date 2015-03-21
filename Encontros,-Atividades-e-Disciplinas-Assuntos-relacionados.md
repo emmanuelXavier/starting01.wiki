@@ -21,3 +21,4 @@
 **DISCIPLINAS/ASSUNTOS**
 * Banco de Dados
     * Modelo entidade - relacionamentos
+    * Cardinalidade
