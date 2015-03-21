@@ -22,4 +22,5 @@
 * Banco de Dados
     * Modelo entidade - relacionamentos
     * Cardinalidade
+    * Modelo Relacional (Chaves primárias, chaves candidatas, chaves estrangeiras, chaves primárias compostas)
     * Transformação do modelo ER para o modelo Relacional
