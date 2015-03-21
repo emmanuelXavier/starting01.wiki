@@ -2,10 +2,15 @@
 ###[RF001] - Cadastro da Instituição
 ***
 Permite o cadastro da instituição que o software gerenciará eventos.
+
 Atributos necessários:
+
 CÓDIGO - obrigatório.
+
 NOME FANTASIA - obrigatório.
+
 CNPJ - obrigatório.
+
 ENDEREÇO - não obrigatório.
 
 ###[RF002] - Cadastro de tipos de locais: 
