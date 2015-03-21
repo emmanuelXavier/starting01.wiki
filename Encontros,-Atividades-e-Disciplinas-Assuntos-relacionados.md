@@ -11,3 +11,13 @@
     * Relacionamentos entre entidades
     * Cardinalidade
     * Normalização
+
+***
+
+### Reunião de 21 de Março de 2015
+
+**ATIVIDADE:** **Modelo entidade-relacionamento**
+
+**DISCIPLINAS/ASSUNTOS**
+* Banco de Dados
+    * Modelo entidade - relacionamentos
