@@ -22,3 +22,4 @@
 * Banco de Dados
     * Modelo entidade - relacionamentos
     * Cardinalidade
+    * Transformação do modelo ER para o modelo Relacional
