@@ -12,7 +12,7 @@
 
 
 * Abril
-* * Sábado 04:
+* * Sábado 11:
 * * Sábado 18:
 * * Sexta 24: Segundo encontro de realinhamento
 ***
